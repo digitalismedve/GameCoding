@@ -33,6 +33,7 @@ class GameView(arcade.Window):
         self.tp_animation_frames = []
         self.tp_animation_index = 0
         self.tp_animation_elapsed = 0.0
+        self.set_mouse_cursor_visible(False)
         self.mouse_x=0
         self.mouse_y=0
         self.show_coordinates = False
