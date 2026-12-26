@@ -222,7 +222,14 @@ class GameView(arcade.Window):
             arcade.draw_text(
                 str(slot_index + 1),
                 slot_left + 7,
-                inventory_bottom + inventory_slot_size - 18,
+                inventory_bottom + inventory_slot
+                elif self.last_key=="s":
+                    self.player_sprite.center_y += -PLAYER_DASH_LENGTH
+
+                elif self.last_key=="a":
+                    self.player_sprite.center_x += -PLAYER_DASH_LENGTH
+
+                elif self.last_key=="d":_size - 18,
                 arcade.color.WHITE,
                 12,
             )
@@ -396,7 +403,7 @@ class GameView(arcade.Window):
 
 
 
-        if time.time() - self.last_change >= 0.3:
+        if time.time() - self.last_change >= 0.30:
             if self.only_camera:
                 pass            
             else:
